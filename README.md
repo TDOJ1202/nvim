@@ -14,7 +14,7 @@ Add the input to your flake:
 ```nix
 {
     inputs = {
-        nvim-voidarc.url = "git+https://git.voidarc.co.uk/voidarc/nvim"
+        nvim-voidarc.url = "github:TDOJ1202/nvim"
     }
 }
 ```
