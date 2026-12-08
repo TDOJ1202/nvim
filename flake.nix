@@ -49,6 +49,10 @@
           gnumake
           imagemagick
           luarocks
+
+          # clipboards
+          wl-clipboard
+          xclip
         ];
       in {
         # Define the default package for this system
