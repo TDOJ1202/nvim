@@ -122,4 +122,4 @@ Keymap("n", "<C-T>q", function()
 	vim.cmd("tabclose")
 end)
 
-Keymap("i", "<leader>a", "ggVG") -- Adds select all
+Keymap("n", "<leader>a", "ggVG") -- Adds select all
