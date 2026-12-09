@@ -13,7 +13,7 @@ vim.api.nvim_set_hl(0, "TelescopeBorder", { fg = "#89b4fa" })
 local actions = require("telescope.actions")
 require("telescope").setup({
 	defaults = {
-		file_ignore_patterns = { ".git/", "%.csv", ".venv", ".node_modules", "node_modules", ".svelte-kit", ".vscode" },
+		file_ignore_patterns = { "%.git/", "%.csv", ".venv", ".node_modules", "node_modules", ".svelte-kit", ".vscode" },
 	},
 	pickers = {
 		buffers = {
