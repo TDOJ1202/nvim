@@ -2,6 +2,13 @@
 
 Built using vim.pack and lots of mini plugins
 
+## My changes
+
+- fix for folders like lazygit/ having its content hidden
+- clipboard manager added
+- added wrapping lines
+- "leader a" keybind to select all lines in a file
+
 ## Installation
 
 This config uses nix-wrapper-modules to forego needing to install dotfiles at all. This results in a cleaner,
