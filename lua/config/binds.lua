@@ -65,12 +65,12 @@ end)
 -- Mini Session Keybinds
 Keymap("n", "<leader>qj", function() -- quit and save session local
 	require("mini.sessions").write(".session")
-	vim.cmd("wqa")
+	vim.cmd("wqa!")
 end)
 
 Keymap("n", "<leader>qd", function() -- quit and delete session
 	require("mini.sessions").delete(".session")
-	vim.cmd("wqa")
+	vim.cmd("wqa!")
 end)
 
 -- Telescope
